@@ -123,6 +123,34 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .visual.is-loaded:before{display:none}
 @media(max-width:580px){.reveal{transform:translateY(15px)}.hero:before{background-size:48px 48px}}
 @media(prefers-reduced-motion:reduce){.reveal,.hero-inner,.hero h1,.hero p,.hero .actions,.hero-meta{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}
+
+/* Category-wise horizontal plan rails */
+.catalog-category .plan-grid{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:14px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:2px 2px 16px;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:thin;
+  scrollbar-color:#555d68 #171a20;
+}
+.catalog-category .plan-grid .plan{
+  flex:0 0 310px;
+  width:310px;
+  min-height:0;
+  scroll-snap-align:start;
+  display:flex;
+  flex-direction:column;
+}
+.catalog-category .plan-grid .plan .specs{margin-top:auto}
+.catalog-category .plan-grid .plan .btn{margin-top:18px}
+@media(max-width:580px){
+  .catalog-category .plan-grid{margin-right:-16px;padding-right:16px;gap:11px}
+  .catalog-category .plan-grid .plan{flex-basis:285px;width:285px}
+}
+
 </style>
 </head>
 <body>
