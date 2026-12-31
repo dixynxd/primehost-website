@@ -151,6 +151,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   .catalog-category .plan-grid .plan{flex-basis:285px;width:285px}
 }
 
+
+/* Wrapped plan cards: three columns, then the next row */
+.catalog-category .plan-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  overflow:visible;
+  padding:2px 0 0;
+  scroll-snap-type:none;
+}
+.catalog-category .plan-grid .plan{
+  width:auto;
+  min-width:0;
+  flex:initial;
+  scroll-snap-align:none;
+}
+@media(max-width:850px){
+  .catalog-category .plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:580px){
+  .catalog-category .plan-grid{
+    grid-template-columns:minmax(0,1fr);
+    margin-right:0;
+    padding-right:0;
+    gap:12px;
+  }
+  .catalog-category .plan-grid .plan{width:auto}
+}
+html,body{max-width:100%;overflow-x:clip}
+
 </style>
 </head>
 <body>
