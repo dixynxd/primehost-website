@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/plans",
+      "destination": "/plans.html"
+    },
+    {
+      "source": "/plans/",
+      "destination": "/plans.html"
+    }
+  ]
+}
