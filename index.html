@@ -95,6 +95,10 @@ body{background:#080808;color:#f5f5f5}
 .service-card:hover,.feature:hover,.number:hover{border-color:#047857!important}
 .btn:focus-visible,.service-card:focus-visible{outline:2px solid #34d399;outline-offset:3px}
 
+
+/* Center desktop navigation independently of the brand */
+@media(min-width:761px){header.nav{position:sticky;top:0}header.nav>.links{position:absolute;left:50%;transform:translateX(-50%);justify-content:center}header.nav>.brand{flex-shrink:0}}
+@media(max-width:760px){header.nav>.links{position:static;transform:none}}
 </style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
