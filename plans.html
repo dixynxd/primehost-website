@@ -88,6 +88,16 @@ body{background:#080808;color:#f4f4f4}
 .vps-banner h2{font-size:clamp(25px,3vw,38px);margin:12px 0}
 .vps-banner p{max-width:620px;color:#aaa;font-size:13px;line-height:1.8}
 @media(max-width:650px){.navdrop .mega{left:auto;right:auto;width:100%;transform:none}.navdrop.open .mega{transform:none}.vps-banner{align-items:flex-start;flex-direction:column}.catalog-region{padding-left:0;padding-right:0}.plan-grid{grid-template-columns:1fr!important}}
+
+/* Subtle emerald identity accent */
+:root{--prime-emerald:#047857;--prime-mint:#34d399}
+::selection{background:#04785755;color:#fff}
+.topline{box-shadow:inset 0 2px 0 #047857}
+.kicker,.eyebrow{color:#34d399!important}
+.navlinks a:hover,.foot-links a:hover{color:#34d399!important}
+.plan-card:hover,.catalog-card:hover,.region-card:hover,.faq-item:hover{border-color:#047857!important}
+.btn:focus-visible,.navcta:focus-visible{outline:2px solid #34d399;outline-offset:3px}
+
 </style></head><body class="plans-page">
 <div class="scroll-progress"><span id="progressBar"></span></div><div class="topline"><div class="wrap"><span>Independent Minecraft server hosting</span><span>India · Dubai · Singapore · Germany</span></div></div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost logo"><div>PRIME<span>HOST</span></div></a><nav class="navlinks" id="navlinks"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/about">About PrimeHost</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#why">Why PrimeHost</a><a href="#faq">FAQ</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Toggle navigation">MENU</button></header>
