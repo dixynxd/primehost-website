@@ -98,6 +98,10 @@ body{background:#080808;color:#f4f4f4}
 .plan-card:hover,.catalog-card:hover,.region-card:hover,.faq-item:hover{border-color:#047857!important}
 .btn:focus-visible,.navcta:focus-visible{outline:2px solid #34d399;outline-offset:3px}
 
+
+/* Center desktop navigation independently of the brand */
+@media(min-width:761px){header.nav{position:sticky;top:0}header.nav>.navlinks{position:absolute;left:50%;transform:translateX(-50%);justify-content:center;white-space:nowrap}header.nav>.brand{flex-shrink:0}}
+@media(max-width:760px){header.nav>.navlinks{position:static;transform:none;white-space:normal}}
 </style></head><body class="plans-page">
 <div class="scroll-progress"><span id="progressBar"></span></div><div class="topline"><div class="wrap"><span>Independent Minecraft server hosting</span><span>India · Dubai · Singapore · Germany</span></div></div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost logo"><div>PRIME<span>HOST</span></div></a><nav class="navlinks" id="navlinks"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/about">About PrimeHost</a><a href="/legal">Terms & Refunds</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#why">Why PrimeHost</a><a href="#faq">FAQ</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Toggle navigation">MENU</button></header>
