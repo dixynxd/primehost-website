@@ -190,6 +190,11 @@ body{background:#080808;color:#f5f5f5}
 .nav>.brand{flex:0 0 auto;white-space:nowrap}
 .nav>.links{flex:1 1 auto;min-width:0;justify-content:flex-end;gap:clamp(7px,.85vw,12px);font-size:10px}
 @media(max-width:1150px) and (min-width:761px){.nav>.links{display:none}.nav>.menu{display:block;margin-left:auto}}
+/* Prevent the PRIMEHOST wordmark from colliding with the Home link. */
+.nav>.brand{flex:0 0 250px;min-width:250px;white-space:nowrap;margin-right:24px}
+.nav>.links{flex:1 1 auto;min-width:0;justify-content:flex-end;gap:clamp(10px,1.1vw,18px)}
+@media(max-width:1050px) and (min-width:761px){.nav>.brand{flex-basis:205px;min-width:205px;margin-right:8px}.nav>.links{gap:9px;font-size:9px}}
+@media(max-width:760px){.nav>.brand{flex:0 1 auto;min-width:0;margin-right:0}.nav>.links{flex:none}}
 </style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
