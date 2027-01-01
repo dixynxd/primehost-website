@@ -96,9 +96,15 @@ body{background:#080808;color:#f5f5f5}
 .btn:focus-visible,.service-card:focus-visible{outline:2px solid #34d399;outline-offset:3px}
 
 
-/* Center desktop navigation independently of the brand */
-@media(min-width:761px){header.nav{position:sticky;top:0}header.nav>.links{position:absolute;left:50%;transform:translateX(-50%);justify-content:center}header.nav>.brand{flex-shrink:0}}
-@media(max-width:760px){header.nav>.links{position:static;transform:none}}
+/* True centered desktop navigation: three-column header layout */
+@media(min-width:761px){
+  header.wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:18px}
+  header.wrap>.brand{grid-column:1;justify-self:start;min-width:0}
+  header.wrap>nav{grid-column:2;justify-self:center;position:static!important;left:auto!important;right:auto!important;transform:none!important;margin:0;white-space:nowrap}
+  header.wrap>.menu{grid-column:3;justify-self:end}
+  header.nav>.links,header.nav>.navlinks{gap:clamp(8px,1vw,14px);font-size:10px}
+}
+@media(max-width:760px){header.wrap{display:flex}header.wrap>nav{position:static;transform:none;white-space:normal}}
 </style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
