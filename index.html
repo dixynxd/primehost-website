@@ -156,6 +156,35 @@ body{background:#080808;color:#f5f5f5}
 .footer-bottom a{color:#bdbdbd}.footer-bottom a:hover{color:#34d399}
 @media(max-width:900px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr;row-gap:32px}.footer-brand-col{grid-row:span 2}.footer-support-col{grid-column:2/-1}}
 @media(max-width:600px){.footer-callout{align-items:flex-start;flex-direction:column;padding:36px 0}.footer-grid{grid-template-columns:1fr 1fr;gap:28px 18px;padding:32px 0}.footer-brand-col{grid-column:1/-1;grid-row:auto;max-width:none}.footer-support-col{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}.footer-col{gap:12px}}
+
+/* Why PrimeHost — real-world experience section */
+.why-prime{background:#0b0d0c;border-block:1px solid #242b27}
+.why-top{display:grid;grid-template-columns:1fr .8fr;align-items:end;gap:55px;margin-bottom:34px}
+.why-top h2{font:600 clamp(43px,6vw,74px)/.96 'Space Grotesk';letter-spacing:-.075em;margin:15px 0 0;color:#f5f5f5}
+.why-top h2 span{color:#34d399}
+.why-lead{max-width:490px;margin:0 0 6px;color:#aeb8b2;font-size:14px;line-height:1.95}
+.proof-panel{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid #285542;background:linear-gradient(120deg,#102019,#0d1210 70%);margin:36px 0 14px}
+.proof-copy{padding:clamp(25px,4vw,48px)}
+.proof-label{font-size:9px;letter-spacing:.19em;color:#34d399;font-weight:700}
+.proof-copy h3{font:600 clamp(28px,3.5vw,42px)/1.05 'Space Grotesk';letter-spacing:-.055em;margin:16px 0;color:#f5f5f5}
+.proof-copy p{font-size:12px;line-height:1.95;color:#b1bcb5;max-width:610px}
+.proof-link{display:inline-flex;gap:28px;align-items:center;margin-top:13px;padding:13px 15px;background:#34d399;color:#07110d;font-size:9px;font-weight:700;letter-spacing:.1em}
+.proof-stats{display:grid;grid-template-columns:1fr 1fr;align-content:center;padding:24px;background:#0a100d;border-left:1px solid #285542}
+.proof-stat{padding:25px 18px;border-bottom:1px solid #254333}
+.proof-stat:nth-child(odd){border-right:1px solid #254333}
+.proof-stat strong{display:block;font:600 clamp(39px,5vw,62px)/1 'Space Grotesk';letter-spacing:-.07em;color:#f4fff8}
+.proof-stat strong span{color:#34d399}
+.proof-stat small{display:block;margin-top:9px;font-size:8px;line-height:1.6;letter-spacing:.13em;color:#9eafa4}
+.proof-stat-wide{grid-column:1/-1;border-bottom:0!important;border-right:0!important;padding-bottom:5px}
+.proof-stat-wide strong{font-size:34px;color:#34d399}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:34px}
+.why-card{padding:23px 20px;min-height:220px;background:#101411;border:1px solid #28372e}
+.why-card>span{font-size:8px;letter-spacing:.16em;color:#34d399}
+.why-card h3{font:600 20px/1.15 'Space Grotesk';margin:24px 0 10px;color:#f1f5f2}
+.why-card p{font-size:10px;line-height:1.9;color:#a3aea6;margin:0}
+.proof-footnote{font-size:9px;line-height:1.7;color:#748078;margin:19px 0 0}
+@media(max-width:900px){.why-top{grid-template-columns:1fr;gap:18px}.why-grid{grid-template-columns:1fr 1fr}.proof-panel{grid-template-columns:1fr}.proof-stats{border-left:0;border-top:1px solid #285542}}
+@media(max-width:600px){.why-grid{grid-template-columns:1fr}.why-card{min-height:unset}.proof-stats{padding:12px}.proof-stat{padding:20px 12px}.proof-stat small{font-size:7px}}
 </style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
@@ -166,7 +195,19 @@ body{background:#080808;color:#f5f5f5}
 
 <section class="section" id="locations"><div class="wrap"><div class="head"><div><div class="kicker">01 / Choose your region</div><h2>Closer to your players.</h2></div><p>Explore the regions in the current catalogue. Actual latency depends on player location, ISP routing and verified physical node location.</p></div><div class="regions"><a class="region" href="/plans?region=India"><span class="flag">🇮🇳</span><h3>India</h3><p>Explore India plans ↗</p></a><a class="region" href="/plans?region=Dubai"><span class="flag">🇦🇪</span><h3>Dubai</h3><p>Explore Dubai plans ↗</p></a><a class="region" href="/plans?region=Singapore"><span class="flag">🇸🇬</span><h3>Singapore</h3><p>Explore Singapore plans ↗</p></a><a class="region" href="/plans?region=Germany"><span class="flag">🇩🇪</span><h3>Germany</h3><p>Explore Germany plans ↗</p></a></div></div></section>
 <section class="section vps-section" id="vps"><div class="wrap vps-banner"><div><div class="kicker">COMING SOON / NEXT CATEGORY</div><h2>VPS hosting is on the way.</h2><p>PrimeHost VPS plans are currently in preparation. Specifications, locations and pricing will be published after they are confirmed.</p></div><span class="vps-status">IN DEVELOPMENT</span></div></section>
-<section class="section" id="features"><div class="wrap"><div class="head"><div><div class="kicker">02 / The PrimeHost approach</div><h2>Pick with clarity.</h2></div><p>See the details that matter before choosing a server. No made-up performance promises—just the listed configurations.</p></div><div class="featuregrid"><article class="feature"><small>01 — RESOURCES</small><h3>Know your allocation</h3><p>Compare RAM, listed CPU allocation and NVMe storage across the catalogue.</p></article><article class="feature"><small>02 — FLEXIBILITY</small><h3>Find your tier</h3><p>Browse options for smaller communities, SMPs, modded servers and larger setups.</p></article><article class="feature"><small>03 — REGIONS</small><h3>Choose your audience</h3><p>Explore four listed regions and verify the actual node location before ordering.</p></article></div></div></section>
+<section class="section why-prime" id="features"><div class="wrap">
+ <div class="why-top"><div><div class="kicker">02 / THE PRIMEHOST DIFFERENCE</div><h2>Built on real<br><span>server experience.</span></h2></div><p class="why-lead">We don't think hosting should be judged by a flashy plan name or a big number on a sales page. It should be judged by how a real server handles real players, real plugins and everyday activity.</p></div>
+ <div class="proof-panel"><div class="proof-copy"><span class="proof-label">A REAL-WORLD WORKLOAD</span><h3>More than a plan on a page.</h3><p>PrimeHost's approach is shaped by hands-on Minecraft server operations. Our mazeSMP project is one example: a live community environment running a plugin-rich setup, with more than 190 players having joined over its lifetime.</p><p>That experience gives us a practical perspective on what server owners care about: dependable operation, enough room for their setup, clear resource limits and the flexibility to manage a growing community.</p><a href="/plans" class="proof-link">EXPLORE HOSTING PLANS <span>↗</span></a></div>
+  <div class="proof-stats"><div class="proof-stat"><strong>127<span>+</span></strong><small>PLUGINS IN THE MAZESMP SETUP</small></div><div class="proof-stat"><strong>190<span>+</span></strong><small>PLAYERS HAVE JOINED MAZESMP</small></div><div class="proof-stat proof-stat-wide"><strong>1</strong><small>FOCUS: PRACTICAL, PLAYER-FIRST HOSTING</small></div></div>
+ </div>
+ <div class="why-grid">
+  <article class="why-card"><span>01 / EXPERIENCE</span><h3>We understand the workload.</h3><p>Running a Minecraft community means more than starting a server. Plugins, updates, world activity, player peaks and routine maintenance all matter. We build our catalogue around the needs of actual server owners.</p></article>
+  <article class="why-card"><span>02 / TRANSPARENCY</span><h3>Know what you're choosing.</h3><p>Compare RAM, CPU allocation, storage, backups, ports and databases before you order. We want you to understand the resources listed on your plan instead of relying on vague “unlimited performance” claims.</p></article>
+  <article class="why-card"><span>03 / FLEXIBILITY</span><h3>Room for different communities.</h3><p>From a small friends-only world to a plugin-heavy SMP or a larger network, browse different plan tiers and regions to find a configuration that matches your requirements.</p></article>
+  <article class="why-card"><span>04 / PLAYER-FIRST</span><h3>Hosting is about the players.</h3><p>Your community notices when a world is slow, unavailable or difficult to manage. Our goal is to make the hosting side clearer, so you can spend more time building the experience your players came for.</p></article>
+ </div>
+ <p class="proof-footnote">mazeSMP figures are based on PrimeHost project information. “190+ players” refers to players who have joined over time, not simultaneous concurrent players. Plugin count and community size are examples of workload experience, not a guarantee of identical performance on every plan.</p>
+ </div></section>
 <section class="section fun" id="community"><div class="wrap funbox"><div><div class="kicker">03 / Server owner toolkit</div><h3>More than just a player count.</h3><p>Build your server around the experience you want: a chill survival world, a plugin-heavy SMP, a modded adventure or a proxy network. Use the plan finder to get a sensible starting point.</p><a class="btn" href="/plans#plan-recommender">FIND MY SERVER SIZE ↗</a></div><div class="numbers"><div class="number"><b>01–05</b><span>Small groups</span></div><div class="number"><b>06–30</b><span>Growing SMPs</span></div><div class="number"><b>31–60</b><span>Busy communities</span></div><div class="number"><b>60+</b><span>Larger setups</span></div></div></div></section>
 <section class="section" id="faq"><div class="wrap"><div class="section-head"><div><div class="kicker">06 / Need to know</div><h2>Frequently asked.</h2></div><p class="section-intro">A few useful notes before choosing a plan.</p></div><div class="faq">
  <div class="faq-item open"><button class="faq-q" aria-expanded="true">What does a PrimeHost hosting plan include?<span class="plus">+</span></button><div class="faq-a">Each plan card lists its monthly price, RAM, CPU allocation, storage and any included backups, extra ports or databases. Inclusions vary by plan, so check the exact card before ordering.</div></div>
