@@ -195,7 +195,18 @@ body{background:#080808;color:#f5f5f5}
 .nav>.links{flex:1 1 auto;min-width:0;justify-content:flex-end;gap:clamp(10px,1.1vw,18px)}
 @media(max-width:1050px) and (min-width:761px){.nav>.brand{flex-basis:205px;min-width:205px;margin-right:8px}.nav>.links{gap:9px;font-size:9px}}
 @media(max-width:760px){.nav>.brand{flex:0 1 auto;min-width:0;margin-right:0}.nav>.links{flex:none}}
-.panel-link{display:inline-flex!important;align-items:center;justify-content:center;padding:9px 13px;border:1px solid #16865b;border-radius:4px;background:#063b2a;color:#d7ffed!important;font-weight:700;letter-spacing:.04em}.panel-link:hover{background:#075238;color:#fff!important;border-color:#34d399}\n</style></head><body>
+.panel-link{display:inline-flex!important;align-items:center;justify-content:center;padding:9px 13px;border:1px solid #16865b;border-radius:4px;background:#063b2a;color:#d7ffed!important;font-weight:700;letter-spacing:.04em}.panel-link:hover{background:#075238;color:#fff!important;border-color:#34d399}\n
+/* Homepage navbar: reserve a real brand column before the navigation. */
+@media (min-width:761px){
+  header.wrap.nav{display:flex!important;align-items:center;justify-content:space-between;gap:24px;}
+  header.wrap.nav>.brand{display:flex;flex:0 0 270px;min-width:270px;width:270px;white-space:nowrap;margin:0;}
+  header.wrap.nav>.links{display:flex;flex:1 1 auto;min-width:0;justify-content:flex-end;align-items:center;gap:clamp(8px,.85vw,13px);font-size:10px;}
+}
+@media (min-width:761px) and (max-width:1150px){
+  header.wrap.nav>.links{display:none;}
+  header.wrap.nav>.menu{display:block;margin-left:auto;}
+}
+</style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a class="panel-link" href="https://panel.primehost.cv/" target="_blank" rel="noopener noreferrer">CLIENT PANEL ↗</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
 <main>
