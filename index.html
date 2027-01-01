@@ -132,6 +132,30 @@ body{background:#080808;color:#f5f5f5}
 .cta .kicker{color:#34d399!important}
 .cta .btn{background:#34d399!important;border-color:#34d399!important;color:#07110d!important}
 .cta .btn:hover{background:#6ee7b7!important;border-color:#6ee7b7!important}
+
+/* Expanded homepage footer */
+.prime-footer{padding:0!important;background:#080808!important;border-top:1px solid #292929!important;color:#eee!important}
+.footer-callout{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:48px 0;border-bottom:1px solid #292929}
+.footer-kicker{font-size:9px;letter-spacing:.2em;color:#34d399;font-weight:700}
+.footer-callout h2{font:600 clamp(27px,3.5vw,42px)/1.08 'Space Grotesk';letter-spacing:-.055em;margin:12px 0 8px;color:#f5f5f5}
+.footer-callout p{margin:0;color:#999;font-size:12px;line-height:1.8}
+.footer-discord{display:inline-flex;align-items:center;gap:30px;padding:17px 20px;background:#34d399;color:#07110d;font-size:10px;font-weight:700;letter-spacing:.1em;white-space:nowrap;transition:.2s}
+.footer-discord:hover{background:#6ee7b7;transform:translateY(-2px)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1.25fr;gap:34px;padding:44px 0 42px}
+.footer-brand{margin-bottom:18px}.footer-brand img{width:42px;height:42px}.footer-brand-col{max-width:280px}
+.footer-about,.footer-support-col p{font-size:11px;line-height:1.9;color:#929292;margin:0 0 18px}
+.footer-status{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid #303030;color:#aaa;font-size:8px;letter-spacing:.1em}
+.footer-status i{width:6px;height:6px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.footer-col h3{font-size:9px;letter-spacing:.16em;color:#34d399;margin:4px 0 8px}
+.footer-col>a{font-size:11px;color:#b7b7b7;transition:color .18s}
+.footer-col>a:hover{color:#fff}
+.footer-col>a span{color:#777;margin-left:5px;font-size:9px}
+.footer-col small{font-size:8px;color:#34d399;margin-left:4px}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 0;border-top:1px solid #292929;color:#777;font-size:8px;letter-spacing:.1em}
+.footer-bottom a{color:#bdbdbd}.footer-bottom a:hover{color:#34d399}
+@media(max-width:900px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr;row-gap:32px}.footer-brand-col{grid-row:span 2}.footer-support-col{grid-column:2/-1}}
+@media(max-width:600px){.footer-callout{align-items:flex-start;flex-direction:column;padding:36px 0}.footer-grid{grid-template-columns:1fr 1fr;gap:28px 18px;padding:32px 0}.footer-brand-col{grid-column:1/-1;grid-row:auto;max-width:none}.footer-support-col{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}.footer-col{gap:12px}}
 </style></head><body>
 <div class="topline">PRIMEHOST NETWORK · FOUR LISTED REGIONS · 45 PLAN OPTIONS</div>
 <header class="wrap nav"><a class="brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost"><div>PRIME<span>HOST</span></div></a><nav class="links" id="links"><a href="/">Home</a><a href="/plans">Minecraft Plans</a><a href="/plans?region=India">India</a><a href="/plans?region=Dubai">Dubai</a><a href="/plans?region=Singapore">Singapore</a><a href="/plans?region=Germany">Germany</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="#features">Why PrimeHost</a><a href="/about">About</a><a href="/#vps">VPS <small>Coming soon</small></a></nav><button class="menu" id="menu" aria-label="Open navigation">MENU</button></header>
@@ -152,7 +176,22 @@ body{background:#080808;color:#f5f5f5}
 <div class="faq-item"><button class="faq-q" aria-expanded="false">Where can I read the rules or get support?<span class="plus">+</span></button><div class="faq-a">Read the <a href="/legal" style="color:#34d399;text-decoration:underline">Terms of Service & Refund Policy</a> for service rules and refund conditions. For plan questions or help, join the <a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer" style="color:#34d399;text-decoration:underline">official PrimeHost Discord</a>.</div></div>
  </div></div></section>
 <section class="cta"><div class="wrap cta-inner"><div><div class="kicker">04 / Start building</div><h2>Your world is waiting.</h2><p>Explore all 45 listed plans and compare the resources.</p></div><a class="btn" href="/plans">BROWSE ALL PLANS ↗</a></div></section>
-</main><footer class="footer"><div class="wrap foot"><span>© 2027 PRIMEHOST · POWER YOUR WORLD.</span><div class="footlinks"><a href="/plans">Hosting plans</a><a href="#locations">Locations</a><a href="#features">Why PrimeHost</a><a href="/about">About PrimeHost</a><a href="/legal">Terms & Refunds</a><a href="#faq">FAQ</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Join Discord ↗</a></div></div></footer>
+</main><footer class="footer prime-footer">
+ <div class="wrap">
+  <div class="footer-callout">
+   <div><span class="footer-kicker">NEED A HAND?</span><h2>Let's get your server online.</h2><p>Not sure which plan fits? Tell us what you're building and get help choosing a setup.</p></div>
+   <a class="footer-discord" href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">JOIN OUR DISCORD <span>↗</span></a>
+  </div>
+  <div class="footer-grid">
+   <div class="footer-brand-col"><a class="brand footer-brand" href="/"><img src="/primehost-logo.jpg" alt="PrimeHost logo"><div>PRIME<span>HOST</span></div></a><p class="footer-about">Minecraft hosting for communities, creators and players building their next world. Compare plans, explore regions and find a setup that fits your server.</p><span class="footer-status"><i></i> MINECRAFT HOSTING CATALOGUE</span></div>
+   <div class="footer-col"><h3>HOSTING</h3><a href="/plans">All hosting plans <span>↗</span></a><a href="/plans#locations">Browse locations</a><a href="/plans#plan-recommender">Plan finder</a><a href="/plans#faq">Hosting FAQ</a><a href="/plans#vps">VPS hosting <small>Coming soon</small></a></div>
+   <div class="footer-col"><h3>REGIONS</h3><a href="/plans#india">India <span>IN</span></a><a href="/plans#singapore">Singapore <span>SG</span></a><a href="/plans#dubai">Dubai <span>AE</span></a><a href="/plans#germany">Germany <span>DE</span></a><a href="/plans">Compare regions ↗</a></div>
+   <div class="footer-col"><h3>COMPANY</h3><a href="/about">About PrimeHost</a><a href="/#features">Why PrimeHost</a><a href="/#faq">Frequently asked</a><a href="/legal">Terms of Service</a><a href="/legal">Refund Policy</a></div>
+   <div class="footer-col footer-support-col"><h3>SUPPORT</h3><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Discord community ↗</a><a href="https://discord.gg/waAQG4myqs" target="_blank" rel="noopener noreferrer">Open a support ticket ↗</a><a href="/legal">Billing & refunds</a><a href="/legal">Legal information</a><p>For plan availability, specifications and order questions, contact us through the official Discord.</p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2027 PRIMEHOST. ALL RIGHTS RESERVED.</span><span>POWER YOUR WORLD.</span><a href="#">BACK TO TOP ↑</a></div>
+ </div>
+</footer>
 <script>
 const menuButton=document.getElementById('menu'),nav=document.getElementById('links');
 menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'CLOSE':'MENU'});
